@@ -1,5 +1,5 @@
 ### EX2 Generating Association Rules for Employee dataset using Apriori Algorithm
-### DATE: 
+### DATE: 05/12/2026
 ### AIM: To generate associate rules for the employee dataset using Apriori Algorithm.
 ### Description:
 In data mining, association rule learning is a popular and well researched method for discovering interesting
@@ -54,4 +54,9 @@ G40,high,yes,excellent,yes
 
 ### OUTPUT:
 
+<img width="1920" height="1080" alt="Screenshot 2026-04-22 155116" src="https://github.com/user-attachments/assets/b62e87b5-9ab8-4df8-8279-47f968b4a7aa" />
+
+
 ### RESULT: 
+
+Association rules were successfully generated from the employee dataset using the Apriori algorithm .
